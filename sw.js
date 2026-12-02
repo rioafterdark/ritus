@@ -1,6 +1,6 @@
 /* Ritus service worker — offline shell, stale-while-revalidate.
    Bump VERSION when you deploy changes you want users to pick up on the next load. */
-const VERSION = 'ritus-v4';
+const VERSION = 'ritus-v5';
 const FONTS = 'ritus-fonts';
 const SHELL = [
   './', './index.html', './style.css', './art.js', './app.js', './manifest.webmanifest',
